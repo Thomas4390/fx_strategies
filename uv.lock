@@ -216,7 +216,7 @@ requires-dist = [
     { name = "pyarrow", specifier = ">=25.0" },
     { name = "pytest", marker = "extra == 'dev'" },
     { name = "scipy", specifier = ">=1.11" },
-    { name = "vectorbtpro", git = "https://github.com/polakowo/vectorbt.pro?rev=f0de7dcbac47acc50bec48029a544f46d900329f" },
+    { name = "vectorbtpro", git = "https://github.com/polakowo/vectorbt.pro?rev=9c7dd647257abbd816aa9c5aaf41edd7bae74ef7" },
 ]
 provides-extras = ["dev"]
 
@@ -572,7 +572,7 @@ name = "pexpect"
 version = "4.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "ptyprocess", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
+    { name = "ptyprocess" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/42/92/cc564bf6381ff43ce1f4d06852fc19a2f11d180f23dc32d9588bee2f149d/pexpect-4.9.0.tar.gz", hash = "sha256:ee7d41123f3c9911050ea2c2dac107568dc43b2d3b0c7557a33212c398ead30f", size = 166450, upload-time = "2023-11-25T09:07:26.339Z" }
 wheels = [
@@ -1178,8 +1178,8 @@ wheels = [
 
 [[package]]
 name = "vectorbtpro"
-version = "2026.6.27"
-source = { git = "https://github.com/polakowo/vectorbt.pro?rev=f0de7dcbac47acc50bec48029a544f46d900329f#f0de7dcbac47acc50bec48029a544f46d900329f" }
+version = "2026.12.25"
+source = { git = "https://github.com/polakowo/vectorbt.pro?rev=9c7dd647257abbd816aa9c5aaf41edd7bae74ef7#9c7dd647257abbd816aa9c5aaf41edd7bae74ef7" }
 dependencies = [
     { name = "attrs" },
     { name = "dateparser" },

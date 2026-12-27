@@ -231,7 +231,7 @@ def test_daily_xs_pipeline_equivalent(label, params, daily_closes):
 
     snapshot = _load_snapshot(_snapshot_path("daily_xs", label))
     pf, _ = pipeline_xs(daily_closes, **params)
-    assert_stats_equivalent(snapshot["stats"], pf.stats())
+    assert_stats_equivalent(snapshot["stats"], pf.stats(agg_func=True))
 
 
 DAILY_TS_CASES = [

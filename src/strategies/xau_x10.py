@@ -289,7 +289,7 @@ def _m1_frame(data: Any, source_stamp: str = SOURCE_STAMP) -> pd.DataFrame:
     frame = frame[["open", "high", "low", "close"]].copy()
     frame.index = _to_bar_open(
         to_session_clock(pd.DatetimeIndex(frame.index)), source_stamp
-    )
+    ).as_unit("ns")
     return frame.sort_index()
 
 
