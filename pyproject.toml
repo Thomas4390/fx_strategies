@@ -19,11 +19,20 @@ dependencies = [
     # Épinglé au commit exact : c'est le moteur de backtest, et une révision
     # flottante (`develop`) rend les résultats non reproductibles d'un mois sur
     # l'autre — voir docs/research/gold_2026-07-25_momentum_sizing.md §9.
-    "vectorbtpro @ git+https://github.com/polakowo/vectorbt.pro@f0de7dcbac47acc50bec48029a544f46d900329f",
+    "pyyaml>=6.0",
+    "vectorbtpro @ git+https://github.com/polakowo/vectorbt.pro@9c7dd647257abbd816aa9c5aaf41edd7bae74ef7",
 ]
 
 [project.optional-dependencies]
 dev = ["pytest", "ipython"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "tabulate>=0.9",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]
